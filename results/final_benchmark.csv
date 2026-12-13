@@ -1,0 +1,11 @@
+Algorithm,Run,Time_seconds
+Fixed_Optimized,1,0.324639
+Fixed_Optimized,2,0.349171
+Fixed_Optimized,3,0.315483
+Fixed_Optimized,4,0.307314
+Fixed_Optimized,5,0.377814
+Sample_Tuned,1,0.534418
+Sample_Tuned,2,0.548656
+Sample_Tuned,3,0.500748
+Sample_Tuned,4,0.580991
+Sample_Tuned,5,0.542382

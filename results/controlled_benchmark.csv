@@ -1,0 +1,21 @@
+Algorithm,Run,Execution Time (s)
+Fixed,1,0.399459
+Fixed,2,0.369997
+Fixed,3,0.404358
+Fixed,4,0.325624
+Fixed,5,0.30297
+Fixed,6,0.310719
+Fixed,7,0.326337
+Fixed,8,0.313817
+Fixed,9,0.330104
+Fixed,10,0.348365
+Adaptive_Heuristic,1,0.38027
+Adaptive_Heuristic,2,0.433532
+Adaptive_Heuristic,3,0.359924
+Adaptive_Heuristic,4,0.396092
+Adaptive_Heuristic,5,0.362517
+Adaptive_Heuristic,6,0.368568
+Adaptive_Heuristic,7,0.344676
+Adaptive_Heuristic,8,0.358218
+Adaptive_Heuristic,9,0.332498
+Adaptive_Heuristic,10,0.337496
